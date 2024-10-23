@@ -2,6 +2,11 @@
 
 This is a fork of https://github.com/phpmetrics/PhpMetrics with some adjustments to make package dependencies for Shopware more understandable.
 
+## What changed
+* Added configuration option `package-depth` to make package dependencies report more coarse-grained (0 will switch to default behavior)
+* Added configuration option `package-exclude` to exclude from report namespaces starting with one of provided prefixes.
+For more details see [PackageSieve](https://github.com/shopwareLabs/PhpMetrics/blob/3.x-custom-package-resolution/src/Hal/Metric/Package/PackageSieve.php) and it's usages.
+
 ## Usage
 
 1. Clone repository
